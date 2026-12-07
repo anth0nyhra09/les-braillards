@@ -1,0 +1,39 @@
+name: casting
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["casting/**", ".github/workflows/casting.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: casting
+  cancel-in-progress: true
+
+jobs:
+  generer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Installer
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg sox libsox-dev
+          pip install -q torch==2.8.0 torchaudio==2.8.0 torchcodec==0.7.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts==0.1.1
+      - name: Générer le casting
+        run: python casting/generer.py
+      - name: Enregistrer les voix dans le dépôt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sorties/casting
+          git commit -q -m "Casting généré"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main

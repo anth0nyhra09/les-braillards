@@ -1,0 +1,38 @@
+{
+ "juge": {
+  "J1": {"nom": "L'hystérique qui déraille", "graine": 21,
+   "voix": "A native French middle-aged man with a high, shrill, squeaky voice that cracks and breaks when he yells. Completely hysterical, out of control, wildly exaggerated cartoon acting, huge pitch jumps",
+   "reference": "Non mais NON ! Non non non ! Pas dans MON tribunal ! Je vais craquer, là, je vous jure, je vais CRAQUER !",
+   "repliques": ["Pistache ! Espèce de... de... de SAC À PUCES !", "Quarante-sept ! QUARANTE-SEPT verres ! Mais t'es MALADE ?!"]},
+  "J2": {"nom": "Le vieux grincheux postillonneur", "graine": 33,
+   "voix": "A native French old man with a nasal, creaky, quavering, high-pitched voice. A grumpy bitter old grandpa spitting his words, grumbling then suddenly screaming, theatrical cartoon character with a very strong personality",
+   "reference": "Ah, la jeunesse... Pouah ! De mon temps, monsieur, on vous pendait pour moins que ça ! Pendu ! Couic !",
+   "repliques": ["Pistache... Ah, te revoilà, toi, vieux sac à puces !", "Quarante-sept verres ! Quarante-sept, bon sang de bois !"]},
+  "J3": {"nom": "La diva pompeuse", "graine": 45,
+   "voix": "A native French man with a haughty, precious, nasal tenor voice. A pompous aristocrat drama queen, over-articulating, stretching vowels, deeply offended, then exploding vulgarly. Very theatrical comedy acting",
+   "reference": "Pardooon ? On me parle, à MOI, sur ce ton ? Je suis scandalisé. Mais scan-da-li-sé, ma parole !",
+   "repliques": ["Pistaaache... Espèce de misérable petit sac à puces.", "Quarante-sept verres, mon cher. Quarante... sept. BORDEL !"]},
+  "J4": {"nom": "Le petit chef mitraillette", "graine": 57,
+   "voix": "A native French man with a tight, pinched, high-pitched voice speaking extremely fast like a machine gun. A short-tempered petty boss from the Paris suburbs, aggressive, barking, breathless, comic intensity",
+   "reference": "Oh oh oh, tu t'calmes ! Tu t'calmes direct ! C'est qui l'juge ? Hein ? C'est qui ? Voilà. C'est BIBI !",
+   "repliques": ["Pistache ! Viens là ! Viens là, sac à puces !", "Quarante-sept verres, wesh ! Quarante-sept ! Tu m'prends pour un con ?"]}
+ },
+ "pistache": {
+  "P1": {"nom": "La racaille traînante", "graine": 61,
+   "voix": "A native French young man with a raspy nasal voice and a lazy Parisian suburb accent, drawling his words, extremely insolent and nonchalant, chewing gum attitude, mocking cartoon character",
+   "reference": "Vas-y, wesh, tranquille... Tu me parles pas comme ça, frérot. Sérieux. T'as cru quoi, là ?",
+   "repliques": ["Ohhh, tu baisses d'un ton, la limace.", "Une limace... avec un sac à dos. Voilà. C'est tout."]},
+  "P2": {"nom": "Le ricaneur surexcité", "graine": 73,
+   "voix": "A native French young man with a high, bouncy, giggly voice, a hyperactive troll who laughs while talking, provocative, teasing, sing-song mockery, wild cartoon energy",
+   "reference": "Hahaha ! Non mais regarde-le ! Regarde sa tête ! Il est tout violet, le pépère, hihihi !",
+   "repliques": ["Ha ! Oh oh oh, tu baisses d'un ton, la limace !", "Hihihi, une limace ! Avec un p'tit sac à dos !"]},
+  "P3": {"nom": "Le blasé qui assassine", "graine": 87,
+   "voix": "A native French young man with a smoky, husky, mid-high voice, totally bored and deadpan, slow dry sarcasm, sighing, contemptuous, ice cold comedic timing",
+   "reference": "Pfff... Oui. Bien sûr. Je suis terrifié. Regarde, je tremble. Vraiment. Quel talent.",
+   "repliques": ["Mmh. Tu vas baisser d'un ton, la limace.", "T'es une limace. Avec un sac à dos. Désolé."]},
+  "P4": {"nom": "Le baratineur du marché", "graine": 99,
+   "voix": "A native French man with a loud, warm, raspy voice and a sunny southern Marseille accent, a smooth-talking hustler, exaggerated, musical, cheeky, full of swagger",
+   "reference": "Oh peuchère ! Monsieur le juge ! Sur la tête de ma mère, j'ai rien fait, je passais, c'est tout !",
+   "repliques": ["Oh ! Tu baisses d'un ton, toi, la limace, hé !", "Mais c'est une limace avec un sac à dos, ça, peuchère !"]}
+ }
+}

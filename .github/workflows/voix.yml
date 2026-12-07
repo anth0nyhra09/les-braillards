@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["voix/**", ".github/workflows/voix.yml"]
+    paths: ["voix/**"]
 
 permissions:
   contents: read
