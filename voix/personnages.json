@@ -1,0 +1,14 @@
+{
+  "juge": {
+    "voix": "A middle-aged native French man with a high-pitched, nasal, reedy voice. A furious judge, outraged, shouting, very fast and energetic",
+    "jeu": "furious, shouting, very fast",
+    "reference": "Silence dans la salle ! J'en ai assez de vos salades, vous m'entendez ? Assez ! Dehors, tout le monde !",
+    "graine": 7
+  },
+  "pistache": {
+    "voix": "A young native French man with a raspy mid-high voice, street-smart and cocky, sarcastic, insolent, mocking, lively",
+    "jeu": "sarcastic, cocky, insolent, lively",
+    "reference": "Ouais, ouais, calme-toi, mon grand. C'est pas moi, j'étais même pas là. T'as une preuve ? Non ? Bah salut !",
+    "graine": 11
+  }
+}

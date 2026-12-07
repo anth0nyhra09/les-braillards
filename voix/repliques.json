@@ -1,0 +1,8 @@
+[
+  {"id": "j1", "perso": "juge", "texte": "Pistache ! Espèce de sac à puces !"},
+  {"id": "j2", "perso": "juge", "texte": "Quarante-sept verres, bordel !"},
+  {"id": "p1", "perso": "pistache", "texte": "Oh ! Tu baisses d'un ton, la limace !"},
+  {"id": "j3", "perso": "juge", "texte": "Je suis un escargot, abruti !"},
+  {"id": "p2", "perso": "pistache", "texte": "Une limace avec un sac à dos."},
+  {"id": "j4", "perso": "juge", "texte": "Je vais te coller perpète !"}
+]

@@ -1,0 +1,69 @@
+name: voix
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["voix/**", ".github/workflows/voix.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: voix
+  cancel-in-progress: true
+
+jobs:
+  generer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        moteur: [voxcpm2, qwen3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Installer
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg sox libsox-dev
+          pip install -q torch==2.8.0 torchaudio==2.8.0 torchcodec==0.7.0 --index-url https://download.pytorch.org/whl/cpu
+          if [ "${{ matrix.moteur }}" = "voxcpm2" ]; then
+            pip install -q voxcpm==2.0.3 transformers==4.57.3
+          else
+            pip install -q qwen-tts==0.1.1
+          fi
+      - name: Générer les voix
+        run: python voix/generer.py ${{ matrix.moteur }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sorties-${{ matrix.moteur }}
+          path: sorties/
+          if-no-files-found: ignore
+
+  publier:
+    needs: generer
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: sorties
+          pattern: sorties-*
+          merge-multiple: true
+      - name: Enregistrer les voix dans le dépôt
+        run: |
+          test -d sorties || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sorties
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Voix générées"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
