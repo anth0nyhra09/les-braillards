@@ -1,0 +1,98 @@
+[
+ {
+  "fichier": "ref_juge.flac",
+  "duree": 5.6,
+  "calcul_s": 64.0,
+  "texte": "Silence dans la salle ! J'en ai assez de vos salades, vous m'entendez ? Assez ! Dehors, tout le monde !"
+ },
+ {
+  "fichier": "ref_pistache.flac",
+  "duree": 8.88,
+  "calcul_s": 100.1,
+  "texte": "Ouais, ouais, calme-toi, mon grand. C'est pas moi, j'étais même pas là. T'as une preuve ? Non ? Bah salut !"
+ },
+ {
+  "fichier": "j1_0.flac",
+  "duree": 2.48,
+  "calcul_s": 34.1,
+  "texte": "Pistache ! Espèce de sac à puces !",
+  "perso": "juge"
+ },
+ {
+  "fichier": "j1_1.flac",
+  "duree": 2.32,
+  "calcul_s": 32.2,
+  "texte": "Pistache ! Espèce de sac à puces !",
+  "perso": "juge"
+ },
+ {
+  "fichier": "j2_0.flac",
+  "duree": 1.76,
+  "calcul_s": 26.0,
+  "texte": "Quarante-sept verres, bordel !",
+  "perso": "juge"
+ },
+ {
+  "fichier": "j2_1.flac",
+  "duree": 1.36,
+  "calcul_s": 21.9,
+  "texte": "Quarante-sept verres, bordel !",
+  "perso": "juge"
+ },
+ {
+  "fichier": "p1_0.flac",
+  "duree": 2.4,
+  "calcul_s": 37.3,
+  "texte": "Oh ! Tu baisses d'un ton, la limace !",
+  "perso": "pistache"
+ },
+ {
+  "fichier": "p1_1.flac",
+  "duree": 1.92,
+  "calcul_s": 32.4,
+  "texte": "Oh ! Tu baisses d'un ton, la limace !",
+  "perso": "pistache"
+ },
+ {
+  "fichier": "j3_0.flac",
+  "duree": 2.24,
+  "calcul_s": 32.2,
+  "texte": "Je suis un escargot, abruti !",
+  "perso": "juge"
+ },
+ {
+  "fichier": "j3_1.flac",
+  "duree": 2.24,
+  "calcul_s": 31.8,
+  "texte": "Je suis un escargot, abruti !",
+  "perso": "juge"
+ },
+ {
+  "fichier": "p2_0.flac",
+  "duree": 1.92,
+  "calcul_s": 31.5,
+  "texte": "Une limace avec un sac à dos.",
+  "perso": "pistache"
+ },
+ {
+  "fichier": "p2_1.flac",
+  "duree": 1.84,
+  "calcul_s": 31.0,
+  "texte": "Une limace avec un sac à dos.",
+  "perso": "pistache"
+ },
+ {
+  "fichier": "j4_0.flac",
+  "duree": 1.68,
+  "calcul_s": 25.5,
+  "texte": "Je vais te coller perpète !",
+  "perso": "juge"
+ },
+ {
+  "fichier": "j4_1.flac",
+  "duree": 1.36,
+  "calcul_s": 21.5,
+  "texte": "Je vais te coller perpète !",
+  "perso": "juge"
+ }
+]
