@@ -33,6 +33,10 @@ jobs:
           pip install -q qwen-tts==0.1.1
       - name: Générer les prises
         run: python episode/generer.py ${{ matrix.replique }}
+      - name: Comparer à la voix choisie
+        run: |
+          pip install -q "setuptools<75" resemblyzer==0.1.4
+          python episode/noter.py ${{ matrix.replique }}
       - uses: actions/upload-artifact@v4
         with:
           name: prises-${{ matrix.replique }}
