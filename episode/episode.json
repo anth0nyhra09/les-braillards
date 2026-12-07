@@ -1,0 +1,38 @@
+{
+ "voix": {
+  "juge": {
+   "ref_texte": "Oh oh oh, tu t'calmes ! Tu t'calmes direct ! C'est qui l'juge ? Hein ? C'est qui ? Voilà. C'est BIBI !",
+   "graine": 400
+  },
+  "pistache": {
+   "ref_texte": "Oh peuchère ! Monsieur le juge ! Sur la tête de ma mère, j'ai rien fait, je passais, c'est tout !",
+   "graine": 800
+  }
+ },
+ "repliques": {
+  "j1": [
+   "juge",
+   "Oh oh oh ! Pistache ! Viens là ! Sac à puces !"
+  ],
+  "j2": [
+   "juge",
+   "Quarante-sept verres ! Hein ? Quarante-sept !"
+  ],
+  "p1": [
+   "pistache",
+   "Oh ! Tu baisses d'un ton, toi, la limace, hé !"
+  ],
+  "j3": [
+   "juge",
+   "C'est un ESCARGOT ! C'est BIBI l'escargot !"
+  ],
+  "p2": [
+   "pistache",
+   "Une limace avec un sac à dos, peuchère !"
+  ],
+  "j4": [
+   "juge",
+   "Perpète ! Direct ! C'est PERPÈTE !"
+  ]
+ }
+}

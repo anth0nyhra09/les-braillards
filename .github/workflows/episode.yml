@@ -1,0 +1,62 @@
+name: episode
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["episode/**", ".github/workflows/episode.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: episode
+  cancel-in-progress: true
+
+jobs:
+  generer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        replique: [j1, j2, p1, j3, p2, j4]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Installer
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg sox libsox-dev
+          pip install -q torch==2.8.0 torchaudio==2.8.0 torchcodec==0.7.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts==0.1.1
+      - name: Générer les prises
+        run: python episode/generer.py ${{ matrix.replique }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: prises-${{ matrix.replique }}
+          path: sorties/episode/
+
+  publier:
+    needs: generer
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: sorties/episode
+          pattern: prises-*
+          merge-multiple: true
+      - name: Enregistrer les prises dans le dépôt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sorties/episode
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Prises de l'épisode générées"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
